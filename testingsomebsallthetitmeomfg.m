@@ -1,0 +1,1 @@
+web("https://ohiostate.collegescheduler.com/terms/Spring%202027%20Semester/options")
